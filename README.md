@@ -33,7 +33,7 @@ Devices must support native Windows boot and match the selected PE's architectur
 | Platform / CPU | Supported Versions |
 | --- | --- |
 | **Older than Snapdragon 850** | **V0.0.3** or **V1.5.2** (recommended) |
-| **Snapdragon 850 – 8cx Gen 3** | **V0.0.3** – **V4.0.3-VI** |
+| **Snapdragon 850 – 8cx Gen 3** | All maintained versions (**V0.0.3** – **V4.0.3-VI**) |
 | **Snapdragon X Elite** | **V3.0.3** (required), **V4.0.3** / **V4.0.3-VI** (compatible) |
 | **Snapdragon X2 Elite & NVIDIA CPUs** | **V4.0.3** / **V4.0.3-VI** (required) |
 | **Apple M-series VMs** | All maintained versions (**V0.0.3** – **V4.0.3-VI**) |
@@ -90,7 +90,7 @@ BYDJ PE（中文名**筑梦顶针**，原名 CNBYDJ PE，意为 *"Build Your Dre
 | 平台 / 处理器 | 推荐 / 支持版本 |
 | --- | --- |
 | **早于骁龙 850** | 推荐 **V0.0.3** 或 **V1.5.2** |
-| **骁龙 850 至 8cx Gen 3** | **V0.0.3** – **V4.0.3-VI** |
+| **骁龙 850 至 8cx Gen 3** | 当前所有版本（**V0.0.3** – **V4.0.3-VI**） |
 | **骁龙 X Elite** | **V3.0.3**（必选），**V4.0.3** / **V4.0.3-VI**（可用） |
 | **骁龙 X2 Elite、英伟达系列 CPU** | **V4.0.3** / **V4.0.3-VI**（必选） |
 | **Apple M 系列虚拟机** | 当前所有版本（**V0.0.3** – **V4.0.3-VI**） |
